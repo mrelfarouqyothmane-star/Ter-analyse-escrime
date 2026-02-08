@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pth
+*.pt
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Outputs
+outputs/*.csv
+outputs/*.png
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
